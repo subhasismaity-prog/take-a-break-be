@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_amenities_amenities",
+  "info": {
+    "displayName": "amenities"
+  },
+  "options": {},
+  "attributes": {
+    "facilities": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}
